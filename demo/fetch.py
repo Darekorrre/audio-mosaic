@@ -18,7 +18,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 AUDIO = HERE / "audio"
-USER_AGENT = "darekore-lab-demo-fetch/0.1 (+https://github.com/Darekorrre/darekore-lab)"
+USER_AGENT = "audio-mosaic-demo-fetch/0.1 (+https://github.com/Darekorrre/audio-mosaic)"
 
 
 def sha1(path: Path) -> str:

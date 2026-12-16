@@ -3,9 +3,9 @@ requires = ["setuptools>=64"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "darekore-lab"
+name = "audio-mosaic"
 version = "0.1.0"
-description = "Small single-file experiments in audio and image processing"
+description = "Rebuild a song from 50 ms fragments of other songs"
 requires-python = ">=3.10"
 license = "MIT"
 dependencies = ["numpy>=1.24"]
@@ -14,7 +14,7 @@ dependencies = ["numpy>=1.24"]
 dev = ["pytest>=8", "ruff>=0.6"]
 
 [tool.setuptools]
-py-modules = []  # the tools are run as scripts; installing only pulls in dependencies
+py-modules = ["audio_mosaic"]
 
 [tool.ruff]
 line-length = 110
