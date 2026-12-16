@@ -51,6 +51,7 @@ def test_match_finds_the_target_inside_the_library():
     songs = [_tone([220, 440], seed=1), _tone([523, 784], seed=2), _tone([300, 900], seed=3)]
     lib = _library_from_arrays(songs, fb, fpb)
     target = am.block_features(am.compressed(am.stft(songs[1])).mag, fb, fpb)
-    S, _P, _W, fit = am.match(target, lib, n_songs=1)
+    S, _P, _W, fit, block_fit = am.match(target, lib, n_songs=1)
     assert (S[:, 0] == 1).mean() > 0.9
     assert fit > 0.9
+    assert block_fit.shape == (len(target),) and block_fit.min() > 0.5

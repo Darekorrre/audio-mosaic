@@ -1,4 +1,4 @@
-"""Download the demo audio listed in sources.json (public domain / CC0, ~108 MB).
+"""Download the demo audio listed in sources.json (public domain / CC0, ~115 MB).
 
     python demo/fetch.py
 

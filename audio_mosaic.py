@@ -168,7 +168,7 @@ def match(
     n_songs: int,
     chunk: int = 256,
     atom_chunk: int = 65536,
-) -> tuple[np.ndarray, np.ndarray, np.ndarray, float]:
+) -> tuple[np.ndarray, np.ndarray, np.ndarray, float, np.ndarray]:
     """Greedy orthogonal matching pursuit, at most one fragment per song per block.
 
     Fragments are picked by positive correlation and gains are kept non-negative
@@ -176,7 +176,7 @@ def match(
     never subtracted.
 
     Returns (song index, fragment index, gain), each of shape (blocks, n_songs),
-    plus the fit (1 = perfect, 0 = nothing explained).
+    plus the overall fit (1 = perfect, 0 = nothing explained) and the fit of each block.
     """
     norms = np.linalg.norm(lib.features, axis=1)
     usable = norms > np.median(norms) * 0.05  # skip near-silent fragments
@@ -186,6 +186,7 @@ def match(
     S = np.zeros((nb, n_songs), np.int32)
     P = np.zeros((nb, n_songs), np.int32)
     W = np.zeros((nb, n_songs), np.float32)
+    block_fit = np.zeros(nb, np.float32)
     resid_sq = 0.0
 
     for c0 in range(0, nb, chunk):
@@ -217,10 +218,11 @@ def match(
             w = np.maximum(w, 0.0)
             resid = y - np.einsum("bdi,bi->bd", A, w)
         W[c0 : c0 + len(y)] = w
+        block_fit[c0 : c0 + len(y)] = 1.0 - np.linalg.norm(resid, axis=1) / (np.linalg.norm(y, axis=1) + 1e-8)
         resid_sq += float((resid**2).sum())
         print(f"  matched {min(c0 + chunk, nb)}/{nb} blocks", file=sys.stderr)
     fit = 1.0 - np.sqrt(resid_sq) / (np.linalg.norm(target) + 1e-8)
-    return S, P, W, fit
+    return S, P, W, fit, block_fit
 
 
 def render(
@@ -303,7 +305,7 @@ def main(argv: list[str] | None = None) -> None:
     x = load_audio(args.target, args.start, args.duration)
     target_z = stft(x)
     y = block_features(compressed(target_z).mag, fb, fpb)
-    S, P, W, fit = match(y, lib, args.songs_per_block)
+    S, P, W, fit, block_fit = match(y, lib, args.songs_per_block)
 
     modes = ["target", "library"] if args.mode == "both" else [args.mode]
     for m in modes:
@@ -317,6 +319,8 @@ def main(argv: list[str] | None = None) -> None:
         "blocks": int(S.shape[0]),
         "block_seconds": fpb * HOP / SR,
         "songs_used": int((counts > 0).sum()),
+        "library": args.library.as_posix(),
+        "max_song_seconds": args.max_song_seconds,
         "top_songs": [
             {"song": paths[i].name, "fragments": int(counts[i])}
             for i in counts.argsort()[::-1][:10]
@@ -326,7 +330,12 @@ def main(argv: list[str] | None = None) -> None:
     }
     (args.out / "report.json").write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
     np.savez_compressed(
-        args.out / "choices.npz", song=S, fragment=P, gain=W, songs=np.array([p.name for p in paths])
+        args.out / "choices.npz",
+        song=S,
+        fragment=P,
+        gain=W,
+        block_fit=block_fit,
+        songs=np.array([p.relative_to(args.library).as_posix() for p in paths]),
     )
     print(json.dumps(report, ensure_ascii=False, indent=2))
 

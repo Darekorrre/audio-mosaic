@@ -11,10 +11,11 @@ license = "MIT"
 dependencies = ["numpy>=1.24"]
 
 [project.optional-dependencies]
-dev = ["pytest>=8", "ruff>=0.6"]
+video = ["pillow>=10"]
+dev = ["pytest>=8", "ruff>=0.6", "pillow>=10"]
 
 [tool.setuptools]
-py-modules = ["audio_mosaic"]
+py-modules = ["audio_mosaic", "make_video"]
 
 [tool.ruff]
 line-length = 110

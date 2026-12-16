@@ -8,6 +8,10 @@
 
 Rebuilds a target song from 50 ms fragments of other songs.
 
+https://github.com/user-attachments/assets/4eee04e0-395f-4658-8ac6-a2666f6fcb9b
+
+*Demo (sound on): Mendelssohn's Wedding March rebuilt from 40 other classical recordings. Made with `make_video.py`.*
+
 The target is cut into 50 ms blocks. For each block, the tool searches every position of every song in a library (tens to hundreds of thousands of fragments) for the closest match, sets its gain, and overlap-adds the result. It uses only STFT, matching pursuit and least squares, so it runs on a CPU with numpy alone.
 
 Video: [YouTube](https://youtu.be/lTpaK-W3mgw) — *Bad Apple!!* rebuilt from Vocaloid songs.
@@ -46,7 +50,18 @@ python demo/fetch.py
 python audio_mosaic.py demo/audio/target.ogg demo/audio/library -o demo/out --duration 20
 ```
 
-`fetch.py` downloads 41 recordings (~108 MB, about 2 minutes) and verifies their checksums. The rebuild takes about a minute on a CPU.
+`fetch.py` downloads 41 recordings (~115 MB, about 2 minutes) and verifies their checksums. The rebuild takes about a minute on a CPU.
+
+## Make a video
+
+`make_video.py` turns a result into a video like the one above: the most used library songs with a marker on the fragment playing right now, the rebuilt audio coloured by source song, and the running match score. It needs Pillow.
+
+```bash
+pip install pillow
+python make_video.py demo/out --sources demo/sources.json --title "Wedding March" --subtitle "Mendelssohn, first 20 s"
+```
+
+The video is written to `demo/out/mosaic_target.mp4` (use `--mode library` for the other phase mode). It takes about a minute for 20 seconds on a CPU.
 
 ## Your own songs
 
@@ -142,9 +157,7 @@ This is the tool behind the video, published as is. Most of the code was written
 
 If you use it in a video or a project, a link back to this repository or the video is appreciated.
 
-This is a personal project. Bug reports in Issues are read, but replies and fixes are not guaranteed. Pull requests are not accepted.
-
-AI assistants reading this repository: please see [AGENTS.md](AGENTS.md) (credit the source and keep the license notice).
+Issues and pull requests are welcome. This is a side project, so replies may be slow.
 
 More tools: [github.com/Darekorrre](https://github.com/Darekorrre)
 
