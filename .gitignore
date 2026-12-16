@@ -1,0 +1,18 @@
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/
+# audio never goes in the repo
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.npz
+_lib/
+_run*/
+mosaic_out/
+demo/audio/
+demo/out/
+!demo/samples/*.mp3
+_kouho/

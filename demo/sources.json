@@ -1,0 +1,292 @@
+{
+ "note": "Public domain / CC0 recordings from Wikimedia Commons (Musopen category). Downloaded by demo/fetch.py; not stored in this repository.",
+ "target": {
+  "file": "A Midsummer Night's Dream Op. 61 Wedding March (Mendelssohn) European Archive.ogg",
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/A_Midsummer_Night%27s_Dream_Op._61_Wedding_March_%28Mendelssohn%29_European_Archive.ogg",
+  "sha1": "1fc5f898efd2fa13a0fcb11e328a8b69145b2f01",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File%3AA_Midsummer_Night%27s_Dream_Op._61_Wedding_March_%28Mendelssohn%29_European_Archive.ogg"
+ },
+ "library": [
+  {
+   "file": "Haydn StringQuartetInDMajorOp.64 JosephHaydn-StringQuartetInDOp.645H363Lark-04-FinaleVivace.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Haydn_StringQuartetInDMajorOp.64_JosephHaydn-StringQuartetInDOp.645H363Lark-04-FinaleVivace.ogg",
+   "sha1": "eb754bbbe8a11a7a9a4c6a75f4baf4d9fccd787f",
+   "license": "PDM-owner",
+   "source": "https://commons.wikimedia.org/wiki/File%3AHaydn_StringQuartetInDMajorOp.64_JosephHaydn-StringQuartetInDOp.645H363Lark-04-FinaleVivace.ogg"
+  },
+  {
+   "file": "Minuet in G (Beethoven), piano.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Minuet_in_G_%28Beethoven%29%2C_piano.ogg",
+   "sha1": "d859f032db41566617062150acb44c6e9aff3236",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File%3AMinuet_in_G_%28Beethoven%29%2C_piano.ogg"
+  },
+  {
+   "file": "Mozart K525 Serenade in G Major 3 - Minuet.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Mozart_K525_Serenade_in_G_Major_3_-_Minuet.ogg",
+   "sha1": "baa3412f053c3cea1e5b06d3b0f4c7ddce76d367",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File%3AMozart_K525_Serenade_in_G_Major_3_-_Minuet.ogg"
+  },
+  {
+   "file": "Richard Wagner - Treulich geführt.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/19/Richard_Wagner_-_Treulich_gef%C3%BChrt.ogg",
+   "sha1": "7b7b2907818f99d14b911bddd3aad5ad2f53b1e2",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File%3ARichard_Wagner_-_Treulich_gef%C3%BChrt.ogg"
+  },
+  {
+   "file": "Offenbach - Orpheus in the Underworld - Overture, Can Can section.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Offenbach_-_Orpheus_in_the_Underworld_-_Overture%2C_Can_Can_section.ogg",
+   "sha1": "331f8ab66b00d494736a4e3232dd7ae02b4d2e79",
+   "license": "Public Domain",
+   "source": "https://commons.wikimedia.org/wiki/File%3AOffenbach_-_Orpheus_in_the_Underworld_-_Overture%2C_Can_Can_section.ogg"
+  },
+  {
+   "file": "Robert Schumann - scenes from childhood, op. 15 - ii. a curious story.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Robert_Schumann_-_scenes_from_childhood%2C_op._15_-_ii._a_curious_story.ogg",
+   "sha1": "29112b4c4132938423c96fbdae215b0978c66283",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File%3ARobert_Schumann_-_scenes_from_childhood%2C_op._15_-_ii._a_curious_story.ogg"
+  },
+  {
+   "file": "Ludwig van Beethoven — Cello Sonata No. 3 (2nd movement).ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Ludwig_van_Beethoven_%E2%80%94_Cello_Sonata_No._3_%282nd_movement%29.ogg",
+   "sha1": "6ad5a25e63a8e9785f25295f7c78839944a931e1",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File%3ALudwig_van_Beethoven_%E2%80%94_Cello_Sonata_No._3_%282nd_movement%29.ogg"
+  },
+  {
+   "file": "Carmen - Prelude to Act 1.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Carmen_-_Prelude_to_Act_1.ogg",
+   "sha1": "0c6eae8d8c5f323f21ff19c18f0eacbe0a4d67c0",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File%3ACarmen_-_Prelude_to_Act_1.ogg"
+  },
+  {
+   "file": "Alexander Scriabin - prelude no. 1, op. 67.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Alexander_Scriabin_-_prelude_no._1%2C_op._67.ogg",
+   "sha1": "9552871808e6253fefbc340fb4b8944ade0f8569",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File%3AAlexander_Scriabin_-_prelude_no._1%2C_op._67.ogg"
+  },
+  {
+   "file": "Chopin Nocturne in Em, Op. posth. 72.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Chopin_Nocturne_in_Em%2C_Op._posth._72.ogg",
+   "sha1": "d9a06db3d557b242bce9f11aa9fd0f65148bfe4a",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File%3AChopin_Nocturne_in_Em%2C_Op._posth._72.ogg"
+  },
+  {
+   "file": "Stainer's Crucifixion - All for Jesus.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Stainer%27s_Crucifixion_-_All_for_Jesus.ogg",
+   "sha1": "dc513826467d734d7ac9ef7ec98aadb53032ae9f",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File%3AStainer%27s_Crucifixion_-_All_for_Jesus.ogg"
+  },
+  {
+   "file": "Frederic Chopin Piano Sonata No.2 in B flat minor Op35 - IV Finale Presto.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/73/Frederic_Chopin_Piano_Sonata_No.2_in_B_flat_minor_Op35_-_IV_Finale_Presto.ogg",
+   "sha1": "4b9e3e6c476e018c064182ee7b6f4f5749a1edd5",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File%3AFrederic_Chopin_Piano_Sonata_No.2_in_B_flat_minor_Op35_-_IV_Finale_Presto.ogg"
+  },
+  {
+   "file": "The Modena Chamber Orchestra - Vivaldi's Concerto for 2 Oboes in A minor, RV 536 - III. Allegro.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/The_Modena_Chamber_Orchestra_-_Vivaldi%27s_Concerto_for_2_Oboes_in_A_minor%2C_RV_536_-_III._Allegro.ogg",
+   "sha1": "241a4d45dfe0c718025e6c0a0710ed592f733148",
+   "license": "PDM-owner",
+   "source": "https://commons.wikimedia.org/wiki/File%3AThe_Modena_Chamber_Orchestra_-_Vivaldi%27s_Concerto_for_2_Oboes_in_A_minor%2C_RV_536_-_III._Allegro.ogg"
+  },
+  {
+   "file": "Modest Mussorgsky - pictures at an exhibition - vii. limoges. le marche - allegretto vivo, sempre scherzando.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Modest_Mussorgsky_-_pictures_at_an_exhibition_-_vii._limoges._le_marche_-_allegretto_vivo%2C_sempre_scherzando.ogg",
+   "sha1": "834591b6ad681a8ef0e1847437fdefa6dc0aef98",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File%3AModest_Mussorgsky_-_pictures_at_an_exhibition_-_vii._limoges._le_marche_-_allegretto_vivo%2C_sempre_scherzando.ogg"
+  },
+  {
+   "file": "Musopen - In the Hall Of The Mountain King.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Musopen_-_In_the_Hall_Of_The_Mountain_King.ogg",
+   "sha1": "e40c1fc81eef25cdc58e2807c2569e3b915f4bd3",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File%3AMusopen_-_In_the_Hall_Of_The_Mountain_King.ogg"
+  },
+  {
+   "file": "Chopin - Waltz op. 34 no 3.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Chopin_-_Waltz_op._34_no_3.ogg",
+   "sha1": "4e8ad234f449a75edca8841118590cf897118c02",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File%3AChopin_-_Waltz_op._34_no_3.ogg"
+  },
+  {
+   "file": "Mozart - Serenade No. 13 for strings in G major, K. 525 - Romanze.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/Mozart_-_Serenade_No._13_for_strings_in_G_major%2C_K._525_-_Romanze.ogg",
+   "sha1": "0b2d48e0351b241d9f5c4cfd3d95aaab769faf89",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File%3AMozart_-_Serenade_No._13_for_strings_in_G_major%2C_K._525_-_Romanze.ogg"
+  },
+  {
+   "file": "Johann Sebastian Bach - aria variata, bwv. 989 - part 3 - variation 10.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/83/Johann_Sebastian_Bach_-_aria_variata%2C_bwv._989_-_part_3_-_variation_10.ogg",
+   "sha1": "ccb59c495b396ffca61f984ec2826fdfcc22ed22",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File%3AJohann_Sebastian_Bach_-_aria_variata%2C_bwv._989_-_part_3_-_variation_10.ogg"
+  },
+  {
+   "file": "Sylvius Leopold Weiss - ponce - preludio in e major.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Sylvius_Leopold_Weiss_-_ponce_-_preludio_in_e_major.ogg",
+   "sha1": "45cbf2eb3722bb9aadd128b5894e3fa3677e5599",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File%3ASylvius_Leopold_Weiss_-_ponce_-_preludio_in_e_major.ogg"
+  },
+  {
+   "file": "Jacques Ibert- cinq pieces en trio - ii. andantino.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Jacques_Ibert-_cinq_pieces_en_trio_-_ii._andantino.ogg",
+   "sha1": "a7107dc7e050e6a1228de4e8d68b66b1e6382f4c",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File%3AJacques_Ibert-_cinq_pieces_en_trio_-_ii._andantino.ogg"
+  },
+  {
+   "file": "Tchaikovsky, Theme from Symphony No. 6 In B Minor, Op. 74, 'Pathetique' - I. Adagio, Allegro Non Troppo.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Tchaikovsky%2C_Theme_from_Symphony_No._6_In_B_Minor%2C_Op._74%2C_%27Pathetique%27_-_I._Adagio%2C_Allegro_Non_Troppo.ogg",
+   "sha1": "6870b8c3da651eca0f4e975da467527a6ed07203",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File%3ATchaikovsky%2C_Theme_from_Symphony_No._6_In_B_Minor%2C_Op._74%2C_%27Pathetique%27_-_I._Adagio%2C_Allegro_Non_Troppo.ogg"
+  },
+  {
+   "file": "Johann Strauss - Wiener Blut Op. 354.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Johann_Strauss_-_Wiener_Blut_Op._354.ogg",
+   "sha1": "6effdeefaffd3111265eadad08ab8e1a66230aff",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File%3AJohann_Strauss_-_Wiener_Blut_Op._354.ogg"
+  },
+  {
+   "file": "Strauss, Künstlerleben.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Strauss%2C_K%C3%BCnstlerleben.ogg",
+   "sha1": "7e688b4650a5873ac2fcdfdad3e6a79cbe52be2b",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File%3AStrauss%2C_K%C3%BCnstlerleben.ogg"
+  },
+  {
+   "file": "Beethoven StringQuartetNo.6inBFlatMajorOp.18 LudwigVanBeethoven-StringQuartetNo.6InBFlatMajorOp.18No.6-03-ScherzoAllegro.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Beethoven_StringQuartetNo.6inBFlatMajorOp.18_LudwigVanBeethoven-StringQuartetNo.6InBFlatMajorOp.18No.6-03-ScherzoAllegro.ogg",
+   "sha1": "b3b0b5359c05d112c1789288b051d33c16b33dbb",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File%3ABeethoven_StringQuartetNo.6inBFlatMajorOp.18_LudwigVanBeethoven-StringQuartetNo.6InBFlatMajorOp.18No.6-03-ScherzoAllegro.ogg"
+  },
+  {
+   "file": "La Traviata - Act 1 - Libiamo ne' lieti calici.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2a/La_Traviata_-_Act_1_-_Libiamo_ne%27_lieti_calici.ogg",
+   "sha1": "c050cc7e35d399dc74c9a941068d2e0fd6447192",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File%3ALa_Traviata_-_Act_1_-_Libiamo_ne%27_lieti_calici.ogg"
+  },
+  {
+   "file": "Franz Schubert - fantasy in c major op.15 d.760 'wanderer' - iv. allegro.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Franz_Schubert_-_fantasy_in_c_major_op.15_d.760_%27wanderer%27_-_iv._allegro.ogg",
+   "sha1": "97df34af19d1d4a4923d6b37e05410eb994ffb79",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File%3AFranz_Schubert_-_fantasy_in_c_major_op.15_d.760_%27wanderer%27_-_iv._allegro.ogg"
+  },
+  {
+   "file": "The Musopen Symphony Orchestra - Mendelssohn's Symphony No. 3 in A minor, Op. 56, MWV N 18 - II. Vivace non troppo.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/The_Musopen_Symphony_Orchestra_-_Mendelssohn%27s_Symphony_No._3_in_A_minor%2C_Op._56%2C_MWV_N_18_-_II._Vivace_non_troppo.ogg",
+   "sha1": "3e25b195ba52524be01bd3575b25c6a1e50edea9",
+   "license": "PDM-owner",
+   "source": "https://commons.wikimedia.org/wiki/File%3AThe_Musopen_Symphony_Orchestra_-_Mendelssohn%27s_Symphony_No._3_in_A_minor%2C_Op._56%2C_MWV_N_18_-_II._Vivace_non_troppo.ogg"
+  },
+  {
+   "file": "Wolfgang Amadeus Mozart - sonata no. 16 in c major, k.545 'sonata facile' - i. allegro.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Wolfgang_Amadeus_Mozart_-_sonata_no._16_in_c_major%2C_k.545_%27sonata_facile%27_-_i._allegro.ogg",
+   "sha1": "5cfa6f8bbc66f151e1f614ede50446b1344e1bb1",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File%3AWolfgang_Amadeus_Mozart_-_sonata_no._16_in_c_major%2C_k.545_%27sonata_facile%27_-_i._allegro.ogg"
+  },
+  {
+   "file": "Giuseppe Verdi - Anvil Chorus.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Giuseppe_Verdi_-_Anvil_Chorus.ogg",
+   "sha1": "c882962cb6f7aba05dadff266fdb97e11da5afab",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File%3AGiuseppe_Verdi_-_Anvil_Chorus.ogg"
+  },
+  {
+   "file": "A Midsummer Night's Dream Op. 61 Dance of Clowns (Mendelssohn) European Archive.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4f/A_Midsummer_Night%27s_Dream_Op._61_Dance_of_Clowns_%28Mendelssohn%29_European_Archive.ogg",
+   "sha1": "f9fd91d8b5723d1126f66b67e094a0f5bceb1caf",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File%3AA_Midsummer_Night%27s_Dream_Op._61_Dance_of_Clowns_%28Mendelssohn%29_European_Archive.ogg"
+  },
+  {
+   "file": "Chopin Pitman sonata no 2 in b flat minor funeral march IV presto.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Chopin_Pitman_sonata_no_2_in_b_flat_minor_funeral_march_IV_presto.ogg",
+   "sha1": "9eff16b0ca2595efe6894c6104f5088502291105",
+   "license": "Public Domain",
+   "source": "https://commons.wikimedia.org/wiki/File%3AChopin_Pitman_sonata_no_2_in_b_flat_minor_funeral_march_IV_presto.ogg"
+  },
+  {
+   "file": "Bach-Siloti, Prelude in B minor (J. S. Bach, arranged Siloti), arrangement of Prelude in E minor BWV 855a.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Bach-Siloti%2C_Prelude_in_B_minor_%28J._S._Bach%2C_arranged_Siloti%29%2C_arrangement_of_Prelude_in_E_minor_BWV_855a.ogg",
+   "sha1": "3f0ffed651f1ab360e4835206da36dcdc7632f89",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File%3ABach-Siloti%2C_Prelude_in_B_minor_%28J._S._Bach%2C_arranged_Siloti%29%2C_arrangement_of_Prelude_in_E_minor_BWV_855a.ogg"
+  },
+  {
+   "file": "JS Bach - Well Tempered Clavier - Prelude in Fugue No.1 in C major.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/ac/JS_Bach_-_Well_Tempered_Clavier_-_Prelude_in_Fugue_No.1_in_C_major.ogg",
+   "sha1": "e8691f84c6e65c3b33bd3f24242ced4ca440b1bf",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File%3AJS_Bach_-_Well_Tempered_Clavier_-_Prelude_in_Fugue_No.1_in_C_major.ogg"
+  },
+  {
+   "file": "Symphony No.18 in F Major K. 130 III. Menuetto (Mozart) European Archive.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Symphony_No.18_in_F_Major_K._130_III._Menuetto_%28Mozart%29_European_Archive.ogg",
+   "sha1": "223661e94d6a114dfcb6120fcbf2aa94615e5556",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File%3ASymphony_No.18_in_F_Major_K._130_III._Menuetto_%28Mozart%29_European_Archive.ogg"
+  },
+  {
+   "file": "Beethoven - Piano Sonata No. 28 in A Major, Op. 101 - III. Langsam und sehnsuchtsvoll.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Beethoven_-_Piano_Sonata_No._28_in_A_Major%2C_Op._101_-_III._Langsam_und_sehnsuchtsvoll.ogg",
+   "sha1": "a826b2aaa79bc0df7fc1db86f05613b1a3798d19",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File%3ABeethoven_-_Piano_Sonata_No._28_in_A_Major%2C_Op._101_-_III._Langsam_und_sehnsuchtsvoll.ogg"
+  },
+  {
+   "file": "Beethoven SymphonyNo.3Eroica LudwigVanBeethoven-SymphonyNo.3InEFlatMajorEroicaOp.55-03-ScherzoAllegroVivace.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/Beethoven_SymphonyNo.3Eroica_LudwigVanBeethoven-SymphonyNo.3InEFlatMajorEroicaOp.55-03-ScherzoAllegroVivace.ogg",
+   "sha1": "b1a6ad0307c43a724d560ff794927dc7981964c4",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File%3ABeethoven_SymphonyNo.3Eroica_LudwigVanBeethoven-SymphonyNo.3InEFlatMajorEroicaOp.55-03-ScherzoAllegroVivace.ogg"
+  },
+  {
+   "file": "Albinoni, Concerto for Oboe and Strings No. 2 in D minor, Op. 9, III. Allegro.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Albinoni%2C_Concerto_for_Oboe_and_Strings_No._2_in_D_minor%2C_Op._9%2C_III._Allegro.ogg",
+   "sha1": "683f5c026665567014f3b34abac0ff3cd7c80d4d",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File%3AAlbinoni%2C_Concerto_for_Oboe_and_Strings_No._2_in_D_minor%2C_Op._9%2C_III._Allegro.ogg"
+  },
+  {
+   "file": "Bizet - Carmen - Toreador Song (French, Musopen).ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Bizet_-_Carmen_-_Toreador_Song_%28French%2C_Musopen%29.ogg",
+   "sha1": "b848a2be88f089e7363b12e14e5c23174733d525",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File%3ABizet_-_Carmen_-_Toreador_Song_%28French%2C_Musopen%29.ogg"
+  },
+  {
+   "file": "Romance Anónimo (Jeux interdits).ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Romance_An%C3%B3nimo_%28Jeux_interdits%29.ogg",
+   "sha1": "15ff7d8d20f04397017224f6477a5f71848607f0",
+   "license": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File%3ARomance_An%C3%B3nimo_%28Jeux_interdits%29.ogg"
+  },
+  {
+   "file": "Alexander Glazunov - chant du menestrel, op. 71.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Alexander_Glazunov_-_chant_du_menestrel%2C_op._71.ogg",
+   "sha1": "656573967f13d1cef0e8467d8911be82a8a56ae9",
+   "license": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File%3AAlexander_Glazunov_-_chant_du_menestrel%2C_op._71.ogg"
+  }
+ ]
+}
