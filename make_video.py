@@ -72,19 +72,19 @@ class Canvas:
 
     def rect(self, box, fill=None, outline=None, width=0, radius=0):
         xy = [v * SS for v in box]
-        self.d.rounded_rectangle(xy, radius * SS, fill, outline, int(width * SS))  # kirei-ok: K1 3x canvas
+        self.d.rounded_rectangle(xy, radius * SS, fill, outline, int(width * SS))
 
     def polyline(self, pts, fill, width):
         xy = [(x * SS, y * SS) for x, y in pts]
-        self.d.line(xy, fill, int(width * SS), joint="curve")  # kirei-ok: K1 3x canvas
+        self.d.line(xy, fill, int(width * SS), joint="curve")
 
     def dot(self, x, y, r, fill):
         xy = [(x - r) * SS, (y - r) * SS, (x + r) * SS, (y + r) * SS]
-        self.d.ellipse(xy, fill)  # kirei-ok: K1 3x canvas
+        self.d.ellipse(xy, fill)
 
     def label(self, xy, s, size, fill, bold=False, anchor="la"):
         pos = (xy[0] * SS, xy[1] * SS)
-        self.d.text(pos, s, fill, self.font(size, bold), anchor)  # kirei-ok: K8 3x canvas
+        self.d.text(pos, s, fill, self.font(size, bold), anchor)
 
     def wave(self, box, env, color):
         x0, y0, x1, y1 = box
